@@ -7,6 +7,9 @@ This file documents the step-by-step process for setting up and developing the P
 ## 1. Prerequisites
 
 - Node.js (LTS version)
+  - nvm install latest
+  - nvm use latest  # Switch to latest Node.js
+  - node -v         # Verify version
 - npm or yarn
 - .NET 8 SDK (or latest supported)
 - Git
@@ -16,11 +19,11 @@ This file documents the step-by-step process for setting up and developing the P
 
 ## 2. Project Initialization Steps
 
-### 2.1. Initialize Git Repository
+### 2.1. Initialize Git Repository (DONE)
 - Create a new git repository in the root folder.
 - Add a .gitignore file (Node, .NET, etc.).
 
-### 2.2. Electron App Setup
+### 2.2. Electron App Setup (DONE)
 - Create the `electron-app/` folder.
 - Initialize with `npm init -y` inside `electron-app/`.
 - Install Electron:
